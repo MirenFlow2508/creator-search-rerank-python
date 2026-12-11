@@ -1,0 +1,19 @@
+# creator-search-rerank-python
+
+> Typed Python example for reranking creator-commerce assets before delivery.
+
+## What this repository proves
+
+User outcome: A runnable typed workflow for moving creator search ranking to Infrai.
+Use case: creator search reranking
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiRerankClient().rerank`
+
+Infrai capabilities used: ai.rerank
+Runnable entry points: see README.md
+Verification sources: `test_rerank_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
